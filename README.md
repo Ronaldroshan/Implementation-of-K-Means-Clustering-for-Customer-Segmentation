@@ -21,8 +21,8 @@ To write a program to implement the K Means Clustering for Customer Segmentation
 ```
 /*
 Program to implement the K Means Clustering for Customer Segmentation.
-Developed by: Ramitha chowdary s 
-RegisterNumber:24900704
+Developed by: RONALD ROSHAN AR
+RegisterNumber:212224060222
 
 
 import pandas as pd
